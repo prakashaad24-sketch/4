@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Modern Chat UI</title>
+
+<style>
+body{
+    margin:0;
+    font-family: "Segoe UI", sans-serif;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* Chat container */
+.chat-container{
+    width:380px;
+    height:520px;
+    background:#ffffff;
+    border-radius:18px;
+    display:flex;
+    flex-direction:column;
+    overflow:hidden;
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* Header */
+.chat-header{
+    background:#111827;
+    color:#fff;
+    padding:16px;
+    text-align:center;
+    font-size:18px;
+    letter-spacing:1px;
+}
+
+/* Messages */
+.chat-messages{
+    flex:1;
+    padding:15px;
+    background:#f9fafb;
+    overflow-y:auto;
+}
+
+.msg{
+    padding:10px 14px;
+    margin:10px 0;
+    max-width:75%;
+    font-size:14px;
+    line-height:1.4;
+    border-radius:14px;
+}
+
+/* Incoming */
+.msg.incoming{
+    background:#e5e7eb;
+    color:#111;
+    border-top-left-radius:0;
+}
+
+/* Outgoing */
+.msg.outgoing{
+    background:#4f46e5;
+    color:#fff;
+    margin-left:auto;
+    border-top-right-radius:0;
+}
+
+/* Input */
+.chat-footer{
+    display:flex;
+    padding:10px;
+    background:#ffffff;
+    border-top:1px solid #e5e7eb;
+}
+
+.chat-footer input{
+    flex:1;
+    padding:10px 14px;
+    border-radius:20px;
+    border:1px solid #d1d5db;
+    outline:none;
+}
+
+.chat-footer button{
+    margin-left:8px;
+    padding:10px 18px;
+    border-radius:50%;
+    border:none;
+    background:#4f46e5;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="chat-container">
+
+    <div class="chat-header">
+        💬 Chat App
+    </div>
+
+    <div class="chat-messages">
+        <div class="msg incoming">Hey there!</div>
+        <div class="msg outgoing">Hi 👋</div>
+        <div class="msg incoming">Nice UI 😄</div>
+        <div class="msg outgoing">Thank you!</div>
+    </div>
+
+    <div class="chat-footer">
+        <input type="text" placeholder="Write your message...">
+        <button>➤</button>
+    </div>
+
+</div>
+
+</body>
+</html>
